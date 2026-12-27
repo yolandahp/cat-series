@@ -1,0 +1,10 @@
+{
+  "name": "cat-series",
+  "version": "0.1.0",
+  "description": "Make an AI cat drama, told in one or two episodes, from idea to finished video: story, locked cast, scripts, one image and one video prompt per scene, the clips in Google Flow, and scheduled posts on X and YouTube.",
+  "author": { "name": "yolandahp", "url": "https://github.com/yolandahp" },
+  "homepage": "https://github.com/yolandahp/cat-series",
+  "repository": "https://github.com/yolandahp/cat-series",
+  "license": "MIT",
+  "keywords": ["ai-video", "cat", "microdrama", "screenwriting", "video-prompt", "google-flow"]
+}

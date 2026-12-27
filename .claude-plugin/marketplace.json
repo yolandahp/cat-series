@@ -1,0 +1,13 @@
+{
+  "name": "cat-series",
+  "description": "An agent skill that makes AI cat dramas, from the story to a scheduled video.",
+  "owner": { "name": "yolandahp" },
+  "plugins": [
+    {
+      "name": "cat-series",
+      "source": "./",
+      "description": "Story, locked cast, scripts, prompts, the clips in Google Flow, and scheduled posts on X and YouTube.",
+      "version": "0.1.0"
+    }
+  ]
+}
